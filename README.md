@@ -53,7 +53,7 @@ Carpeta utilizada para almacenar recursos estáticos como imágenes.
 Clonar el repositorio:
 
 ```bash
-git clone URL_DEL_REPOSITORIO
+git clone https://github.com/fefoktam-coder/app-curso-angular.git
 ```
 
 Instalar dependencias:
@@ -76,11 +76,11 @@ http://localhost:4200
 
 ## Capturas de pantalla
 
-
+<img width="1112" height="659" alt="Tarea 1" src="https://github.com/user-attachments/assets/4f0088e4-ad2b-4a85-a9f0-972e523bf726" />
 
 ## Autor
 
-Fede
+Federico Postiglione
 
 Curso Angular - UTN BA  
 Módulo 1 - Unidad 1
